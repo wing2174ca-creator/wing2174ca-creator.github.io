@@ -1,18 +1,1 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "ca.zizistory.app",
-      "sha256_cert_fingerprints": ["E8:CA:6F:D0:EB:68:65:F8:37:38:F6:77:31:58:BA:EB:C2:F9:6A:66:48:B0:2D:13:4B:71:62:50:AC:4A:C4:DF"]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.wing2174ca_creator.twa",
-      "sha256_cert_fingerprints": ["E8:CA:6F:D0:EB:68:65:F8:37:38:F6:77:31:58:BA:EB:C2:F9:6A:66:48:B0:2D:13:4B:71:62:50:AC:4A:C4:DF"]
-    }
-  }
-]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"ca.zizistory.app","sha256_cert_fingerprints":["E8:CA:6F:D0:EB:68:65:F8:37:38:F6:77:31:58:BA:EB:C2:F9:6A:66:48:B0:2D:13:4B:71:62:50:AC:4A:C4:DF","F9:25:94:B0:93:E0:51:C2:BA:F4:6E:E1:F8:2E:52:10:0E:B5:CD:8C:01:84:E4:5F:AB:7D:73:46:8A:ED:73:0D","A3:51:A1:21:F3:12:F0:9B:B3:A8:B6:11:AA:87:1A:37:BC:46:9C:CC:54:99:82:F5:DC:51:11:93:1C:29:43:20","BD:15:EA:71:6D:C5:8B:54:96:8D:B2:4A:DF:67:73:B2:32:77:43:CD:4B:95:14:CF:CE:6A:33:49:52:BF:B4:59"]}},{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.wing2174ca_creator.twa","sha256_cert_fingerprints":["E8:CA:6F:D0:EB:68:65:F8:37:38:F6:77:31:58:BA:EB:C2:F9:6A:66:48:B0:2D:13:4B:71:62:50:AC:4A:C4:DF"]}}]
